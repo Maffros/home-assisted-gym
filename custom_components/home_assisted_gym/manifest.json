@@ -6,6 +6,7 @@
   "dependencies": ["panel_custom"],
   "documentation": "https://github.com/Maffros/home-assisted-gym",
   "integration_type": "service",
+  "issue_tracker": "https://github.com/Maffros/home-assisted-gym/issues",
   "single_config_entry": true,
   "version": "0.1.0"
 }

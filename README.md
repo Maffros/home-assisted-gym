@@ -21,19 +21,34 @@ implementiert.
 
 Nach dem Einrichten erscheint das Panel **Training** in der Seitenleiste.
 
+## Installation über HACS
+
+1. Öffne HACS in Home Assistant und wähle im Drei-Punkte-Menü
+   **Benutzerdefinierte Repositories**.
+2. Füge `https://github.com/Maffros/home-assisted-gym` hinzu und wähle als
+   Kategorie **Integration**.
+3. Bestätige mit **Hinzufügen** und installiere anschließend
+   **Home Assisted Gym** aus HACS.
+4. Starte Home Assistant neu und füge die Integration unter
+   **Einstellungen → Geräte & Dienste** hinzu.
+
 ## Projektstruktur
 
 ```text
-custom_components/home_assisted_gym/
-├── __init__.py          # Integration einrichten und Sidebar-Panel registrieren
-├── config_flow.py       # Einrichtung über die Home-Assistant-Oberfläche
-├── const.py             # Integrationskonstanten
-├── manifest.json        # Home-Assistant-Metadaten
-├── static/
-│   └── home-assisted-gym.js
-├── strings.json         # Standardtexte für den Einrichtungsdialog
-└── translations/
-    └── de.json          # Deutsche Texte
+├── hacs.json
+└── custom_components/
+    └── home_assisted_gym/
+        ├── __init__.py  # Integration einrichten und Sidebar-Panel registrieren
+        ├── brand/
+        │   └── icon.png # Integrationssymbol für Home Assistant und HACS
+        ├── config_flow.py
+        ├── const.py
+        ├── manifest.json
+        ├── static/
+        │   └── home-assisted-gym.js
+        ├── strings.json
+        └── translations/
+            └── de.json
 ```
 
 ## Entwicklungsziel
