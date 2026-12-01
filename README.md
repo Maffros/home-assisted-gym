@@ -7,10 +7,11 @@ Sessions auf Cast-TVs ist als späteres Ziel vorgesehen.
 
 ## Aktueller Stand
 
-Das Projekt enthält das Grundgerüst einer benutzerdefinierten Home-Assistant-
-Integration mit einem leeren Sidebar-Panel. Trainingspläne, Session-Abläufe,
-Cast-Unterstützung und zusätzliche Home-Assistant-Entitäten sind noch nicht
-implementiert.
+Im Sidebar-Panel lassen sich Trainingspläne erstellen, bearbeiten und löschen.
+Jeder Plan hat einen Titel, eine optionale Beschreibung und Übungen mit Sätzen
+und Wiederholungen. Die Pläne werden serverseitig in Home Assistant gespeichert
+und stehen nach einem Neustart weiter zur Verfügung. Sessions, Cast-Unterstützung
+und zusätzliche Home-Assistant-Entitäten sind noch nicht implementiert.
 
 ## Installation für die Entwicklung
 
@@ -20,6 +21,8 @@ implementiert.
 3. Füge **Home Assisted Gym** unter **Einstellungen → Geräte & Dienste** hinzu.
 
 Nach dem Einrichten erscheint das Panel **Training** in der Seitenleiste.
+Öffne es, erstelle einen Trainingsplan und füge bei Bedarf Übungen hinzu.
+Gespeicherte Pläne können im Panel bearbeitet und gelöscht werden.
 
 ## Installation über HACS
 
@@ -44,16 +47,17 @@ Nach dem Einrichten erscheint das Panel **Training** in der Seitenleiste.
         ├── config_flow.py
         ├── const.py
         ├── manifest.json
+        ├── plans.py     # Validierung und serverseitige Speicherung
         ├── static/
         │   └── home-assisted-gym.js
         ├── strings.json
-        └── translations/
-            └── de.json
+        ├── translations/
+        │   └── de.json
+        └── websocket.py # WebSocket-Befehle für die Oberfläche
 ```
 
 ## Entwicklungsziel
 
-Der erste fachliche Ausbau soll Trainingspläne und deren Sessions abbilden. Die
-Oberfläche wird primär über das Sidebar-Panel bereitgestellt. Die Integration
-soll später Sessions an Cast-fähige Media-Player übertragen können; zusätzliche
-Entitäten werden erst ergänzt, wenn konkrete Anwendungsfälle dafür feststehen.
+Auf den Trainingsplänen sollen später Sessions aufbauen. Die Integration soll
+Sessions an Cast-fähige Media-Player übertragen können; zusätzliche Entitäten
+werden erst ergänzt, wenn konkrete Anwendungsfälle dafür feststehen.

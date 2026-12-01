@@ -15,6 +15,7 @@ from .const import (
     PANEL_TITLE,
     PANEL_URL_PATH,
 )
+from .websocket import async_register_commands
 
 
 async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
@@ -29,6 +30,7 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
             )
         ]
     )
+    async_register_commands(hass)
     return True
 
 
