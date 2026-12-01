@@ -1,0 +1,11 @@
+{
+  "domain": "home_assisted_gym",
+  "name": "Home Assisted Gym",
+  "codeowners": ["@Maffros"],
+  "config_flow": true,
+  "dependencies": ["panel_custom"],
+  "documentation": "https://github.com/Maffros/home-assisted-gym",
+  "integration_type": "service",
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

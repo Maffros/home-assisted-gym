@@ -1,0 +1,11 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Home Assisted Gym",
+        "description": "Richte das Trainings-Panel in Home Assistant ein.",
+        "data": {}
+      }
+    }
+  }
+}
